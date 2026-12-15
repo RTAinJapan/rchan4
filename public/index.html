@@ -1,44 +1,41 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>＼ﾌﾌｯﾋ／</title>
+    <link rel="stylesheet" href="./style.css" type="text/css" />
+    <script src="./jquery.min.js"></script>
+  </head>
 
-<head>
-  <meta charset="UTF-8" />
-  <title>＼ﾌﾌｯﾋ／</title>
-  <link rel="stylesheet" href="./style.css" type="text/css">
-  <script src="./jquery.min.js"></script>
-</head>
-
-<body>
-  <div id="auth" style="display: block;">
-    <input type="button" id="login" value="Discordでログイン" disabled />
-  </div>
-  <div id="content" style="display: none;">
-    <div id="userinfo"></div>
-    <hr />
-    <div>
-      <input type="button" id="get_all_user" class="c-button" value="サーバー参加者の情報取得">
+  <body>
+    <div id="auth" style="display: block">
+      <input type="button" id="login" value="Discordでログイン" disabled />
     </div>
-    <hr />
-    <div>
-      <input type="button" id="get_role_info" class="c-button" value="ロール情報取得" />
-      <input type="text" id="role_id" placeholder="ロールのIDを入れてね" />
-
-    </div>
-    <hr />
-    <div>
-      <input type="button" id="modify_user_role" class="c-button" value="ロール情報変更" />
-      <span><input type="checkbox" id="modify_user_role_is_add" checked="true" />ON:権限追加 / OFF:権限削除</span>
+    <div id="content" style="display: none">
+      <div id="userinfo"></div>
+      <hr />
       <div>
-        <span id="role_info_text"></span>
+        <input type="button" id="get_all_user" class="c-button" value="サーバー参加者の情報取得" />
       </div>
+      <hr />
       <div>
-        <textarea type="text" id="modify_user_role_userIds" placeholder="ユーザIDを入れてね。改行区切り" rows="10"></textarea>
+        <input type="button" id="get_role_info" class="c-button" value="ロール情報取得" />
+        <input type="text" id="role_id" placeholder="ロールのIDを入れてね" />
       </div>
+      <hr />
+      <div>
+        <input type="button" id="modify_user_role" class="c-button" value="ロール情報変更" />
+        <span><input type="checkbox" id="modify_user_role_is_add" checked="true" />ON:権限追加 / OFF:権限削除</span>
+        <div>
+          <span id="role_info_text"></span>
+        </div>
+        <div>
+          <textarea type="text" id="modify_user_role_userIds" placeholder="ユーザIDを入れてね。改行区切り" rows="10"></textarea>
+        </div>
+      </div>
+      <hr />
+      <textarea type="text" id="results" rows="10" style="background-color: lightgray" readonly>実行結果がここに出るよ</textarea>
     </div>
-    <hr />
-    <textarea type="text" id="results" rows="10" style="background-color: lightgray;" readonly>実行結果がここに出るよ</textarea>
-</body>
-
-<script src="./index.js"></script>
-
+    <script src="./index.js"></script>
+  </body>
 </html>

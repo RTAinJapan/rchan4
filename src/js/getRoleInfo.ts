@@ -1,5 +1,5 @@
-import Discord from 'discord.js';
-import config from './config';
+import * as Discord from 'discord.js';
+import config from './config.js';
 
 const main = async (roleId: string) => {
   try {
@@ -31,7 +31,7 @@ const main = async (roleId: string) => {
     if (!role) throw new Error('操作対象のサーバに指定した権限が存在しません。 roleId=' + roleId);
 
     // ログアウト
-    client.destroy();
+    void client.destroy();
 
     return role;
   } catch (error) {
