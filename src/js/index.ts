@@ -22,19 +22,19 @@ app.get('/getLoginUrl', (req, res) => {
 });
 
 app.post('/checkUser', (req, res) => {
-  checkUserInner(req, res);
+  void checkUserInner(req, res);
 });
 
 app.post('/getAllUsers', (req, res) => {
-  getAllUsersInner(req, res);
+  void getAllUsersInner(req, res);
 });
 
 app.post('/getRoleInfo', (req, res) => {
-  getRoleInfoInner(req, res);
+  void getRoleInfoInner(req, res);
 });
 
 app.post('/modifyUserRole', (req, res) => {
-  modifyUserRoleInner(req, res);
+  void modifyUserRoleInner(req, res);
 });
 
 app.listen(config.port, () => {

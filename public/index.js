@@ -27,7 +27,7 @@ $('#get_all_user').on('click', () => {
 
   const data = {};
 
-  fetch(`/getAllUsers`, { method: 'post', headers: { Authorization: `Bearer ${discordToken}`, 'content-type': 'application/json' }, body: JSON.stringify(data) })
+  void fetch(`/getAllUsers`, { method: 'post', headers: { Authorization: `Bearer ${discordToken}`, 'content-type': 'application/json' }, body: JSON.stringify(data) })
     .then((res) => res.json())
     .then((res) => {
       handleDownload(res.data, 'members.csv', true);
@@ -51,7 +51,7 @@ $('#get_role_info').on('click', () => {
   const data = { roleId: id };
   console.log(data);
 
-  fetch(`/getRoleInfo`, { method: 'post', headers: { Authorization: `Bearer ${discordToken}`, 'content-type': 'application/json' }, body: JSON.stringify(data) })
+  void fetch(`/getRoleInfo`, { method: 'post', headers: { Authorization: `Bearer ${discordToken}`, 'content-type': 'application/json' }, body: JSON.stringify(data) })
     .then((res) => res.json())
     .then((res) => {
       roleInfo = res.data;
@@ -94,7 +94,7 @@ $('#modify_user_role').on('click', () => {
 
   const data = { roleId: roleId, isAddRole: isAddRole, members: userIds };
 
-  fetch(`/modifyUserRole`, { method: 'post', headers: { Authorization: `Bearer ${discordToken}`, 'content-type': 'application/json' }, body: JSON.stringify(data) })
+  void fetch(`/modifyUserRole`, { method: 'post', headers: { Authorization: `Bearer ${discordToken}`, 'content-type': 'application/json' }, body: JSON.stringify(data) })
     .then((res) => res.json())
     .then((res) => {
       $('#results').text(JSON.stringify(res.data, null, '  '));
@@ -140,7 +140,7 @@ if (!discordToken) {
   $('#login').prop('disabled', false);
 } else {
   if (new Date().getTime() < Number(discordExpire)) {
-    fetch(`/checkUser`, { method: 'post', headers: { Authorization: `Bearer ${discordToken}`, 'content-type': 'application/json' } })
+    void fetch(`/checkUser`, { method: 'post', headers: { Authorization: `Bearer ${discordToken}`, 'content-type': 'application/json' } })
       .then((res) => res.json())
       .then((res) => {
         const userInfo = res.data;

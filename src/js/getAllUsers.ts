@@ -39,7 +39,7 @@ const main = async () => {
     }
 
     // ログアウト
-    client.destroy();
+    void client.destroy();
 
     return list;
   } catch (error) {

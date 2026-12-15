@@ -75,7 +75,7 @@ const main = async (data: { roleId: string; isAddRole: boolean; members: string[
     }
 
     // ログアウト
-    client.destroy();
+    void client.destroy();
 
     if (missingUsers.length > 0) {
       return {
