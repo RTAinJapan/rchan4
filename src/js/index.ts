@@ -1,9 +1,9 @@
 import express from 'express';
-import config from './config';
-import checkUser from './checkUser';
-import getAllUsers from './getAllUsers';
-import getRoleInfo from './getRoleInfo';
-import modifyUserRole from './modifyUserRole';
+import config from './config.js';
+import checkUser from './checkUser.js';
+import getAllUsers from './getAllUsers.js';
+import getRoleInfo from './getRoleInfo.js';
+import modifyUserRole from './modifyUserRole.js';
 
 const app = express();
 app.use(express.json());

@@ -1,5 +1,5 @@
-import Discord from 'discord.js';
-import config from './config';
+import * as Discord from 'discord.js';
+import config from './config.js';
 
 const main = async (roleId: string) => {
   try {
